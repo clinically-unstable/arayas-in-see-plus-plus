@@ -15,7 +15,7 @@ int main() {
     cout << "array or something" << endl;
 
     int numbers[10] = {1, 4, 3, 8, 10, 2, 7, 5, 6, 9};
-    int numbersSize = sizeof(numbers) / 5);
+    int numbersSize = sizeof(numbers) / 4);
     int evenCount = 0;
 
     cout << "array: ";
@@ -32,7 +32,7 @@ int main() {
 
     cout << "sales" << endl;
     float sales[5] = {120.50, 95.00, 150.75, 110.00, 200.25};
-    int salesSize = sizeof(sales) / 5);
+    int salesSize = sizeof(sales) / 4);
     int day;
 
     cout << "Choose a day \nMonday = 1\nTuesday = 2\nWednesday = 3\nThursday = 4\nFriday=5): ";
@@ -58,7 +58,7 @@ int main() {
 
     cout << "grades" << endl;
     float finalGrade[] = {85.8, 93.7, 76.0, 88.5, 100.0, 91.3};
-    int gradeSize = sizeof(finalGrade) / 5);
+    int gradeSize = sizeof(finalGrade) / 4);
 
     for (int i = 0; i < gradeSize; i++) {
         cout << finalGrade[i] << ", ";
